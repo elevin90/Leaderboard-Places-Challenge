@@ -1,10 +1,13 @@
 # Leaderboard Places Calculation
 
+![Platform Support](https://img.shields.io/badge/platforms-iOS%20%7C%20watchOS%20%7C%20macOS%20%7C%20tvOS-blue)
+
 ## Overview
 
 This project implements a leaderboard ranking algorithm that assigns user places based on their scores and configurable minimum thresholds for the top 3 positions.
 
 ---
+
 
 ## Problem Description
 
